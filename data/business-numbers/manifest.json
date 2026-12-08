@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T02:00:53.409Z",
-  "recordCount": 2769110,
+  "generatedAt": "2026-12-08T07:09:09.288Z",
+  "recordCount": 2769115,
   "sourceTotal": 2782597,
   "sourceCountChanged": true,
   "complete": false,
-  "nextPageNo": 2161,
-  "pagesFetched": 2160,
+  "nextPageNo": 2168,
+  "pagesFetched": 2167,
   "invalidRows": 14,
-  "duplicates": 2166546,
+  "duplicates": 2173541,
   "shards": [
     {
       "path": "shards/00000.json.gz",
@@ -26667,17 +26667,35 @@
       "bytes": 102,
       "sha256": "b57708db8fd9cde914bbe04ff57c8e003e391a06e3ad72e5d5cc985999c364ee",
       "rows": 1
+    },
+    {
+      "path": "shards/04443.json.gz",
+      "bytes": 75,
+      "sha256": "3320108f0d27cffd83d11fd0fa75804e3b32e5e84afb71519fd67a8a76e4bb47",
+      "rows": 1
+    },
+    {
+      "path": "shards/04444.json.gz",
+      "bytes": 206,
+      "sha256": "bcab303cbf9634e37e598aa88b7dc90330eb809f88d798e0a55db09f31f7f48a",
+      "rows": 3
+    },
+    {
+      "path": "shards/04445.json.gz",
+      "bytes": 72,
+      "sha256": "d6dc9f9038adcff95320f4de1e9ae2bf54bbf30bed04eae12433b4e1e46505f3",
+      "rows": 1
     }
   ],
   "routing": {
     "path": "routing.json.gz",
-    "bytes": 13921759,
-    "sha256": "ef0333624fffb6849693015c10f548e40c905c1ac3520f3391d81eeb777b847e"
+    "bytes": 13921869,
+    "sha256": "52342bb3b23bfba0f1e728ee1a5276e0caa63dd42267002dc24c5a35f3c5c775"
   },
   "source": {
     "name": "공정거래위원회 통신판매사업자 등록현황",
     "url": "https://www.data.go.kr/data/15126311/openapi.do"
   },
   "coverage": "공정위 통신판매업 원천 중 수집 완료 페이지까지의 일부 공개자료",
-  "lastError": ""
+  "lastError": "등록현황 API HTTP 500"
 }
