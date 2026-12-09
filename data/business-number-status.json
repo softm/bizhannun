@@ -1,12 +1,12 @@
 {
   "provider": "ftc",
-  "lastAttemptAt": "2026-12-09T03:39:44.953Z",
-  "lastSuccessAt": "2026-12-09T03:50:05.200Z",
+  "lastAttemptAt": "2026-12-09T05:47:48.516Z",
+  "lastSuccessAt": "2026-12-09T05:58:14.357Z",
   "status": "partial",
   "source": "https://www.data.go.kr/data/15126311/openapi.do",
   "message": "",
-  "recordCount": 2769212,
+  "recordCount": 2769260,
   "sourceTotal": 2783153,
-  "nextPageNo": 2408,
+  "nextPageNo": 2528,
   "complete": false
 }
