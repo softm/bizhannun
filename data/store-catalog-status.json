@@ -6,11 +6,10 @@
     "timezone": "Asia/Seoul",
     "cron": "17 21 * * *"
   },
-  "lastAttemptAt": "2026-12-19T00:31:06Z",
+  "lastAttemptAt": "2026-12-30T01:54:45Z",
   "lastSuccessAt": "2026-10-31T00:56:27Z",
-  "status": "unchanged",
-  "lastError": "",
+  "status": "failed",
+  "lastError": "<urlopen error timed out>",
   "sourceDate": "2026-09-30",
-  "acceptedCount": 2753778,
-  "lastCheckedAt": "2026-12-19T00:31:09Z"
+  "acceptedCount": 2753778
 }
